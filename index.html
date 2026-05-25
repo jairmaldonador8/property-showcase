@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quinta Los Nogales · Antes y Después · VITA Studio</title>
+<meta name="description" content="La transformación de una quinta histórica en el norte de México. Antes y después de Quinta Los Nogales — arquitectura, paisajismo y revival contemporáneo por VITA Studio." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<style>
+/* ──────────────────────────────────────────────
+   QUINTA LOS NOGALES · BEFORE & AFTER
+   VITA Studio · Editorial premium aesthetic
+   ────────────────────────────────────────────── */
+
+:root {
+  --bg: #F5F4F0;
+  --bg-2: #FFFFFF;
+  --bg-3: #EAE8E3;
+  --ink: #3A3E45;
+  --ink-2: #5A606A;
+  --ink-3: #8A909A;
+  --line: rgba(58, 62, 69, 0.12);
+  --line-strong: rgba(58, 62, 69, 0.28);
+  --gold: #3A3E45;
+  --gold-2: #1A1C20;
+  --accent: #C9A96E;
+  --serif: 'Playfair Display', 'Times New Roman', serif;
+  --display: 'Playfair Display', serif;
+  --sans: 'Outfit', system-ui, -apple-system, sans-serif;
+  --maxw: 1440px;
+  --pad: clamp(20px, 4vw, 56px);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* Headings default to regular weight (editorial style); add bold via explicit font-weight */
+h1, h2, h3, h4, h5, h6 { font-weight: 400; }
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+/* Grain overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  mix-blend-mode: overlay;
+}
+
+/* ════════════════ NAV ════════════════ */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 9999;
+  padding: 18px var(--pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(245, 244, 240, 0.95);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--line);
+  transition: padding 0.3s ease, background 0.3s ease;
+}
+.nav.scrolled { padding-top: 12px; padding-bottom: 12px; }
+.nav__brand { display: flex; align-items: center; gap: 18px; }
+.nav__logo-text {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--gold);
+  letter-spacing: 1px;
+  display: block;
+}
+.nav__brand-meta {
+  border-left: 1px solid var(--line);
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.nav__brand-prop {
+  font-family: var(--display);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.nav__brand-sub {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.nav__center {
+  display: flex;
+  gap: 36px;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.nav__center a { position: relative; transition: color 0.3s; }
+.nav__center a:hover { color: var(--gold); }
+.nav__center a::after {
+  content: '';
+  position: absolute;
+  bottom: -6px; left: 0;
+  width: 0; height: 1px;
+  background: var(--gold);
+  transition: width 0.4s ease;
+}
+.nav__center a:hover::after { width: 100%; }
+.nav__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 22px;
+  border: 1px solid var(--line-strong);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: all 0.3s;
+}
+.nav__cta:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--bg);
+}
+.nav__cta svg { width: 14px; height: 14px; }
+@media (max-width: 900px) {
+  .nav__center { display: none; }
+  .nav__brand-meta { display: none; }
+}
+
+/* ════════════════ HERO ════════════════ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: flex-end;
+  padding: 120px var(--pad) var(--pad);
+  overflow: hidden;
+  isolation: isolate;
+  --ink: #ffffff;
+  --ink-2: rgba(255,255,255,0.85);
+  --ink-3: rgba(255,255,255,0.6);
+  --gold: #C9A96E;
+  --gold-2: #b8985e;
+  --bg: #1a1c20;
+  color: var(--ink);
+}
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background:
+    radial-gradient(ellipse at 70% 20%, rgba(201, 169, 110, 0.08), transparent 60%),
+    radial-gradient(ellipse at 20% 80%, rgba(20, 20, 18, 1), var(--bg) 70%),
+    linear-gradient(180deg, #0d0d0c 0%, #050505 100%);
+}
+.hero__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  z-index: -2;
+  opacity: 0;
+  animation: heroFadeIn 1.6s 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  background: #0a0a0a;
+  filter: brightness(0.75) contrast(1.05);
+}
+@keyframes heroFadeIn {
+  from { opacity: 0; transform: scale(1.06); }
+  to { opacity: 1; transform: scale(1); }
+}
+.hero__shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg,
+      rgba(10,10,10,0.55) 0%,
+      rgba(10,10,10,0.30) 30%,
+      rgba(10,10,10,0.65) 70%,
+      rgba(10,10,10,0.96) 100%),
+    linear-gradient(90deg,
+      rgba(10,10,10,0.50) 0%,
+      rgba(10,10,10,0.10) 50%,
+      rgba(10,10,10,0.50) 100%);
+}
+.hero__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding-bottom: clamp(40px, 8vw, 80px);
+}
+.hero__meta {
+  display: flex;
+  gap: 24px;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 28px;
+  align-items: center;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 1s 0.1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.hero__meta-dot {
+  width: 6px; height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+.hero__title {
+  font-family: var(--display);
+  font-size: clamp(48px, 10vw, 152px);
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  margin-bottom: 32px;
+  opacity: 0;
+  animation: fadeUp 1.2s 0.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.hero__title em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  color: var(--gold);
+  display: block;
+}
+.hero__lead {
+  max-width: 580px;
+  font-size: clamp(15px, 1.4vw, 18px);
+  line-height: 1.65;
+  color: var(--ink-2);
+  margin-bottom: 40px;
+  opacity: 0;
+  animation: fadeUp 1.2s 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  opacity: 0;
+  animation: fadeUp 1.2s 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.hero__stamp {
+  font-family: var(--display);
+  font-size: clamp(28px, 3.5vw, 44px);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.hero__stamp-sub {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-top: 10px;
+}
+.hero__actions { display: flex; gap: 16px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 32px;
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn svg { width: 14px; height: 14px; transition: transform 0.4s; }
+.btn:hover svg { transform: translateX(4px); }
+.btn--gold {
+  background: var(--gold);
+  color: #1a1c20;
+  border-color: var(--gold);
+}
+.btn--gold:hover { background: var(--gold-2); border-color: var(--gold-2); }
+.btn--ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+.hero .btn--ghost { border-color: rgba(255,255,255,0.28); }
+.btn--ghost:hover {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.hero .btn--ghost:hover { background: #fff; color: #1a1c20; border-color: #fff; }
+
+.hero__scroll {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  opacity: 0;
+  animation: fadeUp 1.2s 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.hero__scroll-line {
+  width: 1px; height: 40px;
+  background: linear-gradient(to bottom, transparent, var(--gold));
+  animation: scrollLine 2s ease-in-out infinite;
+}
+@keyframes scrollLine {
+  0%, 100% { transform: scaleY(1); transform-origin: top; opacity: 0.4; }
+  50% { transform: scaleY(1.3); opacity: 1; }
+}
+
+/* ════════════════ RIBBON ════════════════ */
+.ribbon {
+  background: var(--bg-2);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.ribbon__inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 40px var(--pad);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+.ribbon__item {
+  text-align: center;
+  border-right: 1px solid var(--line);
+  padding: 8px 0;
+}
+.ribbon__item:last-child { border-right: none; }
+.ribbon__value {
+  font-family: var(--display);
+  font-size: clamp(28px, 3.2vw, 40px);
+  line-height: 1;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.ribbon__value em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.55em;
+  color: var(--ink-3);
+  font-weight: 300;
+}
+.ribbon__label {
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+@media (max-width: 900px) {
+  .ribbon__inner { grid-template-columns: repeat(2, 1fr); gap: 32px 0; }
+  .ribbon__item { border-right: none; border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+  .ribbon__item:nth-last-child(-n+1) { border-bottom: none; padding-bottom: 8px; }
+}
+
+/* ════════════════ SECTION ════════════════ */
+section { position: relative; }
+.section { padding: clamp(80px, 12vw, 160px) var(--pad); }
+.section__inner { max-width: var(--maxw); margin: 0 auto; }
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+.eyebrow::before { content: ''; width: 40px; height: 1px; background: var(--accent); }
+.h2 {
+  font-family: var(--display);
+  font-size: clamp(40px, 6vw, 88px);
+  line-height: 1;
+  letter-spacing: -0.015em;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+.h2 em { font-family: var(--serif); font-style: italic; color: var(--accent); font-weight: 300; }
+.lead {
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.7;
+  color: var(--ink-2);
+  max-width: 640px;
+}
+
+/* ════════════════ MANIFIESTO (intro) ════════════════ */
+.manifesto {
+  background: var(--bg);
+  padding: clamp(100px, 14vw, 180px) var(--pad);
+  position: relative;
+}
+.manifesto__bg-mark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0.05;
+  font-family: var(--display);
+  font-size: clamp(180px, 28vw, 420px);
+  color: var(--ink);
+  letter-spacing: -0.05em;
+  line-height: 1;
+  font-style: italic;
+  z-index: 0;
+}
+.manifesto__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+}
+.manifesto__lead {
+  font-family: var(--display);
+  font-size: clamp(28px, 4vw, 56px);
+  line-height: 1.25;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 40px;
+}
+.manifesto__lead em {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--accent);
+}
+.manifesto__rule {
+  width: 1px;
+  height: 64px;
+  background: var(--accent);
+  margin: 48px auto 32px;
+}
+.manifesto__caption {
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+/* ════════════════ BEFORE & AFTER SLIDER ════════════════ */
+.compare {
+  background: var(--bg-2);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: clamp(80px, 12vw, 160px) 0;
+}
+.compare__head {
+  max-width: var(--maxw);
+  margin: 0 auto clamp(60px, 8vw, 96px);
+  padding: 0 var(--pad);
+  text-align: center;
+}
+.compare__head .eyebrow { justify-content: center; }
+.compare__head .lead { margin: 0 auto; text-align: center; }
+
+.compare__chapter {
+  max-width: var(--maxw);
+  margin: 0 auto clamp(80px, 10vw, 140px);
+  padding: 0 var(--pad);
+}
+.compare__chapter:last-child { margin-bottom: 0; }
+
+.compare__chapter-head {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: clamp(24px, 4vw, 56px);
+  align-items: end;
+  margin-bottom: 48px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.compare__chapter-num {
+  font-family: var(--display);
+  font-size: clamp(40px, 6vw, 88px);
+  line-height: 1;
+  color: var(--accent);
+  font-style: italic;
+  font-weight: 300;
+}
+.compare__chapter-title {
+  font-family: var(--display);
+  font-size: clamp(28px, 3.5vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  color: var(--ink);
+}
+.compare__chapter-meta {
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  text-align: right;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .compare__chapter-head {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    text-align: left;
+  }
+  .compare__chapter-meta { text-align: left; }
+}
+
+.compare__copy {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 4vw, 64px);
+  margin-bottom: 48px;
+}
+.compare__copy p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink-2);
+}
+.compare__copy p:first-child::first-letter {
+  font-family: var(--display);
+  font-size: 3.4em;
+  float: left;
+  line-height: 0.85;
+  margin: 6px 12px 0 -2px;
+  color: var(--accent);
+}
+@media (max-width: 700px) {
+  .compare__copy { grid-template-columns: 1fr; gap: 20px; }
+}
+
+/* Slider component */
+.slider {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  background: #1a1c20;
+  user-select: none;
+  cursor: ew-resize;
+  box-shadow:
+    0 40px 80px -20px rgba(0, 0, 0, 0.25),
+    0 0 0 1px var(--line);
+}
+.slider__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+/* The after wrapper is a clipping window. It changes width as the user drags.
+   The image inside must keep its full natural size (matching the slider's full width)
+   so the "after" image appears to be revealed underneath. */
+.slider__after-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  overflow: hidden;
+  will-change: width;
+}
+.slider__after-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  /* width is set via JS to match the slider's full width */
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  -webkit-user-drag: none;
+  max-width: none;
+}
+.slider__handle {
+  position: absolute;
+  top: 0; bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #fff;
+  z-index: 5;
+  pointer-events: none;
+  transform: translateX(-50%);
+  box-shadow: 0 0 24px rgba(0,0,0,0.4);
+  will-change: left;
+}
+.slider__knob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.3),
+    0 0 0 1px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+.slider__handle:hover .slider__knob,
+.slider.is-dragging .slider__knob {
+  transform: translate(-50%, -50%) scale(1.08);
+}
+.slider__knob svg {
+  width: 22px;
+  height: 22px;
+  color: #1a1c20;
+}
+.slider__label {
+  position: absolute;
+  top: 24px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.18);
+  pointer-events: none;
+}
+.slider__label--before { left: 24px; }
+.slider__label--after { right: 24px; background: rgba(201, 169, 110, 0.85); border-color: rgba(201, 169, 110, 0.6); }
+.slider__label-dot {
+  width: 6px; height: 6px;
+  background: #fff;
+  border-radius: 50%;
+}
+.slider__hint {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.18);
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #fff;
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity 0.6s ease;
+  animation: hintFloat 2.4s ease-in-out infinite;
+}
+.slider.is-touched .slider__hint { opacity: 0; }
+@keyframes hintFloat {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(-4px); }
+}
+.slider__hint svg { width: 14px; height: 14px; }
+
+@media (max-width: 600px) {
+  .slider { aspect-ratio: 4/5; }
+  .slider__label { font-size: 9px; padding: 8px 12px; top: 16px; }
+  .slider__label--before { left: 16px; }
+  .slider__label--after { right: 16px; }
+  .slider__knob { width: 56px; height: 56px; }
+  .slider__hint {
+    bottom: 16px;
+    font-size: 9px;
+    padding: 8px 12px;
+    /* On mobile, the slider is portrait and the hint can interfere with the knob.
+       Move it above the knob area by using top positioning instead. */
+    top: auto;
+    bottom: 16px;
+  }
+}
+
+/* Extra gallery row beneath some chapters */
+.compare__extras {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.compare__extras-item {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  background: var(--bg-3);
+}
+.compare__extras-item img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.compare__extras-item:hover img { transform: scale(1.04); }
+.compare__extras-item::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: 16px; left: 16px;
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(8px);
+  padding: 8px 14px;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+@media (max-width: 600px) {
+  .compare__extras { grid-template-columns: 1fr; }
+}
+
+/* ════════════════ FICHA ════════════════ */
+.spec { background: var(--bg); }
+.spec__head { text-align: center; margin-bottom: 80px; }
+.spec__head .eyebrow { justify-content: center; }
+.spec__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 88px);
+}
+.spec__block h3 {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 4px;
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+.spec__block .spec__rule {
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 28px;
+}
+.spec__list { list-style: none; }
+.spec__list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  gap: 16px;
+}
+.spec__list li:last-child { border-bottom: none; }
+.spec__list .k {
+  color: var(--ink-3);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+.spec__list .v {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 17px;
+  letter-spacing: 0.01em;
+  text-align: right;
+}
+.spec__list .v em { font-style: normal; color: var(--accent); }
+@media (max-width: 700px) {
+  .spec__grid { grid-template-columns: 1fr; }
+}
+
+/* ════════════════ PROCESS / TIMELINE ════════════════ */
+.process {
+  background: var(--bg-2);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.process__head { text-align: center; margin-bottom: 80px; }
+.process__head .eyebrow { justify-content: center; }
+.process__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+.process__step {
+  padding: 48px 32px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  transition: background 0.4s ease;
+}
+.process__step:last-child { border-right: none; }
+.process__step:hover { background: var(--bg-3); }
+.process__step-num {
+  font-family: var(--display);
+  font-size: 14px;
+  color: var(--accent);
+  letter-spacing: 0.24em;
+  margin-bottom: 32px;
+  display: block;
+}
+.process__step-title {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  color: var(--ink);
+}
+.process__step-desc {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-3);
+}
+@media (max-width: 900px) {
+  .process__grid { grid-template-columns: repeat(2, 1fr); }
+  .process__step:nth-child(2) { border-right: none; }
+  .process__step:nth-child(3) { border-right: 1px solid var(--line); }
+}
+@media (max-width: 600px) {
+  .process__grid { grid-template-columns: 1fr; }
+  .process__step { border-right: none; }
+}
+
+/* ════════════════ CTA / CONTACTO ════════════════ */
+.cta {
+  background: #1a1c20;
+  color: #fff;
+  padding: clamp(100px, 14vw, 180px) var(--pad);
+  position: relative;
+  overflow: hidden;
+  --gold: #C9A96E;
+  --gold-2: #b8985e;
+  --ink: #fff;
+  --ink-2: rgba(255,255,255,0.85);
+  --line-strong: rgba(255,255,255,0.28);
+}
+.cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(201, 169, 110, 0.12), transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(201, 169, 110, 0.06), transparent 50%);
+  pointer-events: none;
+}
+.cta__inner {
+  position: relative;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  text-align: center;
+}
+.cta .eyebrow { color: var(--accent); justify-content: center; }
+.cta__title {
+  font-family: var(--display);
+  font-size: clamp(40px, 6.5vw, 96px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  margin-bottom: 32px;
+  color: #fff;
+}
+.cta__title em {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--accent);
+  font-weight: 300;
+  display: block;
+}
+.cta__lead {
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.7;
+  color: rgba(255,255,255,0.75);
+  max-width: 640px;
+  margin: 0 auto 48px;
+}
+.cta__actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.cta .btn--ghost {
+  color: #fff;
+  border-color: rgba(255,255,255,0.28);
+}
+.cta .btn--ghost:hover {
+  background: #fff;
+  color: #1a1c20;
+  border-color: #fff;
+}
+
+/* ════════════════ FOOTER ════════════════ */
+.footer {
+  background: var(--bg-2);
+  padding: 64px var(--pad) 32px;
+  border-top: 1px solid var(--line);
+}
+.footer__inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+.footer__brand-name {
+  font-family: var(--display);
+  font-size: 20px;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.footer__brand-sub {
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 24px;
+}
+.footer__brand-desc {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-2);
+  max-width: 400px;
+}
+.footer__col h4 {
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+.footer__col ul { list-style: none; }
+.footer__col li { margin-bottom: 10px; }
+.footer__col a {
+  font-size: 14px;
+  color: var(--ink);
+  transition: color 0.3s;
+  font-family: var(--serif);
+}
+.footer__col a:hover { color: var(--accent); }
+.footer__bottom {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+@media (max-width: 700px) {
+  .footer__inner { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* ════════════════ STICKY WHATSAPP ════════════════ */
+.fab {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+  z-index: 9000;
+  transition: transform 0.3s ease;
+}
+.fab:hover { transform: scale(1.08); }
+.fab svg { width: 28px; height: 28px; color: #fff; }
+
+/* ════════════════ REVEAL ON SCROLL ════════════════ */
+/* Reveal is a progressive enhancement — content is visible by default.
+   JS adds .reveal-init to enable the hidden state, then .is-in to reveal. */
+.reveal-init { opacity: 0; transform: translateY(40px); transition: opacity 1s ease, transform 1s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.reveal-init.is-in { opacity: 1; transform: translateY(0); }
+
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════ NAV ════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav__brand">
+    <a href="#" class="nav__logo-text">Quinta Los Nogales</a>
+    <div class="nav__brand-meta">
+      <span class="nav__brand-prop">Una transformación</span>
+      <span class="nav__brand-sub">VITA Studio · 2026</span>
+    </div>
+  </div>
+  <div class="nav__center">
+    <a href="#manifesto">Historia</a>
+    <a href="#compare">Antes & Después</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+  <a href="#contacto" class="nav__cta">
+    Visitar
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+</nav>
+
+<!-- ════════════════════════════════════════ HERO ════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero__bg"></div>
+  <img class="hero__img" src="assets/01-after-casa-frente.jpg" alt="Quinta Los Nogales · fachada renovada" />
+  <div class="hero__shade"></div>
+
+  <div class="hero__inner">
+    <div class="hero__meta">
+      <span class="hero__meta-dot"></span>
+      <span>Proyecto · Restauración integral</span>
+      <span>·</span>
+      <span>Norte de México · 2026</span>
+    </div>
+
+    <h1 class="hero__title">
+      Quinta
+      <em>Los Nogales.</em>
+    </h1>
+
+    <p class="hero__lead">
+      Una quinta histórica devuelta a la vida. Bajo la sombra de nogales centenarios, una casa de adobe ocre se transforma en un refugio contemporáneo — sin perder el alma del norte.
+    </p>
+
+    <div class="hero__row">
+      <div>
+        <div class="hero__stamp">El antes. El después.</div>
+        <div class="hero__stamp-sub">9 espacios · 12 transformaciones</div>
+      </div>
+      <div class="hero__actions">
+        <a href="#compare" class="btn btn--gold">
+          Ver transformación
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#contacto" class="btn btn--ghost">
+          Contacto
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll">
+    <span>Desliza</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════ RIBBON ════════════════════════════════════════ -->
+<section class="ribbon">
+  <div class="ribbon__inner">
+    <div class="ribbon__item">
+      <div class="ribbon__value">9 <em>espacios</em></div>
+      <div class="ribbon__label">Intervenidos</div>
+    </div>
+    <div class="ribbon__item">
+      <div class="ribbon__value">2 <em>casas</em></div>
+      <div class="ribbon__label">Habitacionales</div>
+    </div>
+    <div class="ribbon__item">
+      <div class="ribbon__value">1 <em>palapa</em></div>
+      <div class="ribbon__label">Lounge cristal</div>
+    </div>
+    <div class="ribbon__item">
+      <div class="ribbon__value">1 <em>cancha</em></div>
+      <div class="ribbon__label">Rayados FC</div>
+    </div>
+    <div class="ribbon__item">
+      <div class="ribbon__value">+30 <em>nogales</em></div>
+      <div class="ribbon__label">Preservados</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════ MANIFIESTO ════════════════════════════════════════ -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto__bg-mark">N</div>
+  <div class="manifesto__inner">
+    <p class="manifesto__lead">
+      Algunas quintas no se construyen. <em>Se heredan.</em> Esta, con sus muros de adobe, su piscina vieja y sus nogales que vieron crecer generaciones, pedía una sola cosa: <em>respeto.</em>
+    </p>
+    <div class="manifesto__rule"></div>
+    <div class="manifesto__caption">El proyecto · una conversación entre lo que fue y lo que viene</div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════ COMPARE / BEFORE & AFTER ════════════════════════════════════════ -->
+<section class="compare" id="compare">
+  <div class="compare__head">
+    <div class="eyebrow">Antes & Después</div>
+    <h2 class="h2">La <em>transformación</em><br>en nueve actos.</h2>
+    <p class="lead">Desliza cada imagen para revelar el antes y el después. Cada espacio fue intervenido con un solo principio: <em>preservar lo esencial, modernizar lo necesario.</em></p>
+  </div>
+
+  <!-- CAPÍTULO 1 - CASA PRINCIPAL FACHADA -->
+  <article class="compare__chapter">
+    <header class="compare__chapter-head">
+      <div class="compare__chapter-num">01</div>
+      <h3 class="compare__chapter-title">La casa principal · fachada</h3>
+      <div class="compare__chapter-meta">Volumen primario · 280 m²</div>
+    </header>
+    <div class="compare__copy">
+      <p>Las columnas de concreto se conservaron. La estructura quedó intacta. Lo que cambió fue todo lo demás: el adobe ocre cedió paso a un acabado en blanco arena, los marcos negros sustituyeron las ventanas viejas, y un voladizo limpio reemplazó la techumbre castigada por décadas de sol.</p>
+      <p>El gesto más radical fue el más sutil — devolverle a la casa la dignidad que el tiempo le había quitado. La iluminación arquitectónica enmarca cada columna al caer la noche, y las escaleras con luz indirecta convierten la entrada en una pieza ceremonial.</p>
+    </div>
+    <div class="slider" data-slider>
+      <img class="slider__img slider__img--before" src="assets/01-before-casa-frente.jpg" alt="Casa principal antes" />
+      <div class="slider__after-wrap">
+        <img class="slider__after-img" src="assets/01-after-casa-frente.jpg" alt="Casa principal después" />
+      </div>
+      <div class="slider__label slider__label--before"><span class="slider__label-dot"></span>Antes</div>
+      <div class="slider__label slider__label--after"><span class="slider__label-dot"></span>Después</div>
+      <div class="slider__handle">
+        <div class="slider__knob">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        </div>
+      </div>
+      <div class="slider__hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        Desliza para comparar
+      </div>
+    </div>
+    <div class="compare__extras">
+      <div class="compare__extras-item" data-label="Casa principal · perspectiva">
+        <img src="assets/02-after-casa-perspectiva.jpg" alt="Vista perspectiva" />
+      </div>
+      <div class="compare__extras-item" data-label="Casa principal · terraza nocturna">
+        <img src="assets/03-after-casa-terraza.jpg" alt="Terraza" />
+      </div>
+    </div>
+  </article>
+
+  <!-- CAPÍTULO 2 - CASA PRINCIPAL PERSPECTIVA -->
+  <article class="compare__chapter">
+    <header class="compare__chapter-head">
+      <div class="compare__chapter-num">02</div>
+      <h3 class="compare__chapter-title">La casa principal · perspectiva</h3>
+      <div class="compare__chapter-meta">Vista 3/4 · fachada lateral</div>
+    </header>
+    <div class="compare__copy">
+      <p>El nogal viejo que crece pegado al muro permaneció exactamente donde estaba. La arquitectura se acomodó al árbol, no al revés. Esa fue la regla número uno del proyecto: ningún árbol mayor a 20 años sería removido.</p>
+      <p>El piso de tierra dura se convirtió en un sendero de piedra ondulado, bordeado de agaves, yucas y rocas de río. El paisajismo árido recupera la vegetación nativa del noreste mexicano sin pretender ser otra cosa.</p>
+    </div>
+    <div class="slider" data-slider>
+      <img class="slider__img slider__img--before" src="assets/02-before-casa-perspectiva.jpg" alt="Vista perspectiva antes" />
+      <div class="slider__after-wrap">
+        <img class="slider__after-img" src="assets/02-after-casa-perspectiva.jpg" alt="Vista perspectiva después" />
+      </div>
+      <div class="slider__label slider__label--before"><span class="slider__label-dot"></span>Antes</div>
+      <div class="slider__label slider__label--after"><span class="slider__label-dot"></span>Después</div>
+      <div class="slider__handle">
+        <div class="slider__knob">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        </div>
+      </div>
+      <div class="slider__hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        Desliza para comparar
+      </div>
+    </div>
+  </article>
+
+  <!-- CAPÍTULO 3 - PALAPA -->
+  <article class="compare__chapter">
+    <header class="compare__chapter-head">
+      <div class="compare__chapter-num">03</div>
+      <h3 class="compare__chapter-title">La palapa · pabellón de cristal</h3>
+      <div class="compare__chapter-meta">Lounge circular · 80 m²</div>
+    </header>
+    <div class="compare__copy">
+      <p>Donde antes había una losa abandonada y un muro suelto entre la maleza, hoy se levanta un pabellón de cristal con techo de madera y un lounge circular hundido. La biblioteca, el fogón colgante y el bar de mármol oscuro hacen de este el corazón social de la quinta.</p>
+      <p>La estructura completamente transparente disuelve el límite entre adentro y afuera. Los nogales rodean el pabellón como columnas naturales — al anochecer, las luces cálidas del interior se reflejan en el cristal y la escena se vuelve cinematográfica.</p>
+    </div>
+    <div class="slider" data-slider>
+      <img class="slider__img slider__img--before" src="assets/04-before-palapa.jpg" alt="Palapa antes" />
+      <div class="slider__after-wrap">
+        <img class="slider__after-img" src="assets/04-after-palapa-exterior.jpg" alt="Palapa después" />
+      </div>
+      <div class="slider__label slider__label--before"><span class="slider__label-dot"></span>Antes</div>
+      <div class="slider__label slider__label--after"><span class="slider__label-dot"></span>Después</div>
+      <div class="slider__handle">
+        <div class="slider__knob">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        </div>
+      </div>
+      <div class="slider__hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        Desliza para comparar
+      </div>
+    </div>
+    <div class="compare__extras">
+      <div class="compare__extras-item" data-label="Interior · lounge circular">
+        <img src="assets/04-after-palapa-interior.jpg" alt="Interior palapa" />
+      </div>
+      <div class="compare__extras-item" data-label="Pabellón exterior · vista nocturna">
+        <img src="assets/04-after-palapa-exterior.jpg" alt="Pabellón exterior nocturno" />
+      </div>
+    </div>
+  </article>
+
+  <!-- CAPÍTULO 4 - PISCINA FRENTE -->
+  <article class="compare__chapter">
+    <header class="compare__chapter-head">
+      <div class="compare__chapter-num">04</div>
+      <h3 class="compare__chapter-title">La piscina · vista frontal</h3>
+      <div class="compare__chapter-meta">Alberca + jacuzzi + camastros sumergidos</div>
+    </header>
+    <div class="compare__copy">
+      <p>La piscina vieja, con su agua estancada color musgo y los muros azules descascarados, se demolió por completo. En su lugar nació una nueva alberca de mosaico beige con cascada de piedra, jacuzzi integrado y dos camastros sumergidos en el agua.</p>
+      <p>El muro divisorio que antes ocultaba la vista trasera se convirtió en el protagonista — una pieza vertical de piedra natural con cortina de agua iluminada. A los costados, daybeds de madera bajo dosel y luminarias bajas que dibujan el contorno del jardín.</p>
+    </div>
+    <div class="slider" data-slider>
+      <img class="slider__img slider__img--before" src="assets/05-before-pool-frente.jpg" alt="Piscina frente antes" />
+      <div class="slider__after-wrap">
+        <img class="slider__after-img" src="assets/05-after-pool-frente.jpg" alt="Piscina frente después" />
+      </div>
+      <div class="slider__label slider__label--before"><span class="slider__label-dot"></span>Antes</div>
+      <div class="slider__label slider__label--after"><span class="slider__label-dot"></span>Después</div>
+      <div class="slider__handle">
+        <div class="slider__knob">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        </div>
+      </div>
+      <div class="slider__hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        Desliza para comparar
+      </div>
+    </div>
+  </article>
+
+  <!-- CAPÍTULO 5 - PISCINA LATERAL -->
+  <article class="compare__chapter">
+    <header class="compare__chapter-head">
+      <div class="compare__chapter-num">05</div>
+      <h3 class="compare__chapter-title">La piscina · vista lateral</h3>
+      <div class="compare__chapter-meta">Deck integrado · paisajismo árido</div>
+    </header>
+    <div class="compare__copy">
+      <p>La vista lateral revela la verdadera escala del rediseño. El deck de concreto agrietado y los charcos de hojas dieron paso a un piso continuo de mosaico beige que envuelve la alberca, el jacuzzi y los daybeds bajo dosel.</p>
+      <p>Las luces empotradas en el muro de piedra y los faroles bajos crean un ritmo lumínico que hace de este espacio el más fotografiado de la quinta al anochecer.</p>
+    </div>
+    <div class="slider" data-slider>
+      <img class="slider__img slider__img--before" src="assets/06-before-pool-lateral.jpg" alt="Piscina lateral antes" />
+      <div class="slider__after-wrap">
+        <img class="slider__after-img" src="assets/06-after-pool-lateral.jpg" alt="Piscina lateral después" />
+      </div>
+      <div class="slider__label slider__label--before"><span class="slider__label-dot"></span>Antes</div>
+      <div class="slider__label slider__label--after"><span class="slider__label-dot"></span>Después</div>
+      <div class="slider__handle">
+        <div class="slider__knob">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        </div>
+      </div>
+      <div class="slider__hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        Desliza para comparar
+      </div>
+    </div>
+  </article>
+
+  <!-- CAPÍTULO 6 - BAÑOS -->
+  <article class="compare__chapter">
+    <header class="compare__chapter-head">
+      <div class="compare__chapter-num">06</div>
+      <h3 class="compare__chapter-title">Los baños · servicio exterior</h3>
+      <div class="compare__chapter-meta">Dos módulos · diseño boutique</div>
+    </header>
+    <div class="compare__copy">
+      <p>El búnker de servicio — esa estructura tosca con dos vanos sin puerta que servía de bodega — se transformó en un pabellón de baños boutique. Dos módulos espejados con muros texturizados, uno en piedra de río, otro en duela vertical de madera.</p>
+      <p>Los lavabos de mármol negro en voladizo, los espejos retroiluminados y los faroles tipo apliques de pared elevan lo que normalmente es funcional a un gesto arquitectónico. Detalle invisible, impacto enorme.</p>
+    </div>
+    <div class="slider" data-slider>
+      <img class="slider__img slider__img--before" src="assets/07-before-banos.jpg" alt="Baños antes" />
+      <div class="slider__after-wrap">
+        <img class="slider__after-img" src="assets/07-after-banos.jpg" alt="Baños después" />
+      </div>
+      <div class="slider__label slider__label--before"><span class="slider__label-dot"></span>Antes</div>
+      <div class="slider__label slider__label--after"><span class="slider__label-dot"></span>Después</div>
+      <div class="slider__handle">
+        <div class="slider__knob">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        </div>
+      </div>
+      <div class="slider__hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        Desliza para comparar
+      </div>
+    </div>
+  </article>
+
+  <!-- CAPÍTULO 7 - CANCHA -->
+  <article class="compare__chapter">
+    <header class="compare__chapter-head">
+      <div class="compare__chapter-num">07</div>
+      <h3 class="compare__chapter-title">La cancha · homenaje a Rayados</h3>
+      <div class="compare__chapter-meta">Fútbol 7 · pasto sintético · branding oficial</div>
+    </header>
+    <div class="compare__copy">
+      <p>El terreno baldío al fondo de la propiedad — pasto seco, ramas amontonadas, basura acumulada — escondía un potencial obvio: el espacio perfecto para una cancha de fútbol 7. Y si se va a hacer, se hace en grande.</p>
+      <p>La cancha es un homenaje al Club de Fútbol Monterrey. Pasto sintético FIFA, mallas perimetrales de 6 metros, vallas con el escudo oficial y el lema "En la vida y en la cancha". Una pieza única que convierte cualquier sábado en partido.</p>
+    </div>
+    <div class="slider" data-slider>
+      <img class="slider__img slider__img--before" src="assets/08-before-cancha.jpg" alt="Cancha antes" />
+      <div class="slider__after-wrap">
+        <img class="slider__after-img" src="assets/08-after-cancha-vista.jpg" alt="Cancha después" />
+      </div>
+      <div class="slider__label slider__label--before"><span class="slider__label-dot"></span>Antes</div>
+      <div class="slider__label slider__label--after"><span class="slider__label-dot"></span>Después</div>
+      <div class="slider__handle">
+        <div class="slider__knob">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        </div>
+      </div>
+      <div class="slider__hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        Desliza para comparar
+      </div>
+    </div>
+    <div class="compare__extras">
+      <div class="compare__extras-item" data-label="Vista aérea · drone">
+        <img src="assets/08-after-cancha-aerea.jpg" alt="Cancha aérea" />
+      </div>
+      <div class="compare__extras-item" data-label="Vista superior · pasto FIFA">
+        <img src="assets/08-after-cancha-aerea2.jpg" alt="Cancha aérea 2" />
+      </div>
+    </div>
+  </article>
+
+  <!-- CAPÍTULO 8 - CASA SECUNDARIA -->
+  <article class="compare__chapter">
+    <header class="compare__chapter-head">
+      <div class="compare__chapter-num">08</div>
+      <h3 class="compare__chapter-title">La casa secundaria · entrada</h3>
+      <div class="compare__chapter-meta">Volumen accesorio · 90 m²</div>
+    </header>
+    <div class="compare__copy">
+      <p>La pequeña casa accesoria — abandonada, con la puerta de madera podrida, los muros agrietados y la maleza creciéndole encima — se reconvirtió en una suite independiente con su propia identidad arquitectónica.</p>
+      <p>El muro de piedra de río envuelve la entrada como un gesto de bienvenida. La puerta de cristal a doble altura, el sendero curvo iluminado y el paisajismo de yucas y agaves convierten lo que era una bodega olvidada en una pieza completamente nueva.</p>
+    </div>
+    <div class="slider" data-slider>
+      <img class="slider__img slider__img--before" src="assets/09-before-casa-secundaria.jpg" alt="Casa secundaria antes" />
+      <div class="slider__after-wrap">
+        <img class="slider__after-img" src="assets/09-after-casa-secundaria.jpg" alt="Casa secundaria después" />
+      </div>
+      <div class="slider__label slider__label--before"><span class="slider__label-dot"></span>Antes</div>
+      <div class="slider__label slider__label--after"><span class="slider__label-dot"></span>Después</div>
+      <div class="slider__handle">
+        <div class="slider__knob">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        </div>
+      </div>
+      <div class="slider__hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+        Desliza para comparar
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- ════════════════════════════════════════ PROCESS ════════════════════════════════════════ -->
+<section class="process" id="proceso">
+  <div class="section">
+    <div class="section__inner">
+      <div class="process__head">
+        <div class="eyebrow">El proceso</div>
+        <h2 class="h2">Cuatro fases.<br>Un solo <em>compromiso.</em></h2>
+      </div>
+      <div class="process__grid">
+        <div class="process__step">
+          <span class="process__step-num">01 · Diagnóstico</span>
+          <h3 class="process__step-title">Auditoría arquitectónica</h3>
+          <p class="process__step-desc">Inventario completo de estructuras, vegetación y materiales aprovechables. Identificamos qué se conserva, qué se restaura y qué se demuele.</p>
+        </div>
+        <div class="process__step">
+          <span class="process__step-num">02 · Concepto</span>
+          <h3 class="process__step-title">Lenguaje y narrativa</h3>
+          <p class="process__step-desc">Definición del estilo arquitectónico, paleta de materiales y atmósfera lumínica. El cliente aprueba renders fotorrealistas antes de levantar un solo muro.</p>
+        </div>
+        <div class="process__step">
+          <span class="process__step-num">03 · Ejecución</span>
+          <h3 class="process__step-title">Coordinación de obra</h3>
+          <p class="process__step-desc">Supervisión semanal, control de calidad de acabados y gestión de proveedores especializados. El cliente recibe reportes visuales cada viernes.</p>
+        </div>
+        <div class="process__step">
+          <span class="process__step-num">04 · Entrega</span>
+          <h3 class="process__step-title">Styling y fotografía</h3>
+          <p class="process__step-desc">Mobiliario, iluminación final, paisajismo de remate y sesión fotográfica profesional. La quinta se entrega lista para ser vivida y fotografiada.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════ FICHA TÉCNICA ════════════════════════════════════════ -->
+<section class="spec">
+  <div class="section">
+    <div class="section__inner">
+      <div class="spec__head">
+        <div class="eyebrow">Ficha técnica</div>
+        <h2 class="h2">El proyecto<br>en <em>números.</em></h2>
+      </div>
+      <div class="spec__grid">
+        <div class="spec__block">
+          <h3>Construcción</h3>
+          <div class="spec__rule">Datos generales</div>
+          <ul class="spec__list">
+            <li><span class="k">Tipología</span><span class="v">Restauración integral</span></li>
+            <li><span class="k">Volúmenes</span><span class="v"><em>2</em> casas + 1 palapa</span></li>
+            <li><span class="k">Construcción total</span><span class="v">~ 450 m²</span></li>
+            <li><span class="k">Terreno</span><span class="v">~ 3,200 m²</span></li>
+            <li><span class="k">Año del proyecto</span><span class="v">2026</span></li>
+            <li><span class="k">Ubicación</span><span class="v">Norte de México</span></li>
+          </ul>
+        </div>
+        <div class="spec__block">
+          <h3>Amenidades</h3>
+          <div class="spec__rule">Lo que se entrega</div>
+          <ul class="spec__list">
+            <li><span class="k">Alberca</span><span class="v">Nueva · con cascada</span></li>
+            <li><span class="k">Jacuzzi</span><span class="v">Integrado</span></li>
+            <li><span class="k">Palapa</span><span class="v">Pabellón de cristal</span></li>
+            <li><span class="k">Cancha</span><span class="v">Fútbol 7 · pasto FIFA</span></li>
+            <li><span class="k">Baños exteriores</span><span class="v">2 módulos boutique</span></li>
+            <li><span class="k">Paisajismo</span><span class="v">Árido nativo</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════ CTA ════════════════════════════════════════ -->
+<section class="cta" id="contacto">
+  <div class="cta__inner">
+    <div class="eyebrow">¿Tu quinta es la próxima?</div>
+    <h2 class="cta__title">
+      Hablemos de<br>
+      <em>tu transformación.</em>
+    </h2>
+    <p class="cta__lead">
+      Si tienes una propiedad que merece más de lo que recibió en los últimos años, agenda una visita. Te decimos qué se puede hacer, cuánto tiempo toma, y cómo se ve el después — antes de mover un solo tabique.
+    </p>
+    <div class="cta__actions">
+      <a href="https://wa.me/528123532365?text=Hola,%20vi%20Quinta%20Los%20Nogales%20y%20me%20interesa%20agendar%20una%20visita." class="btn btn--gold" target="_blank" rel="noopener">
+        Agendar visita
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="mailto:hola@vitastudio.site" class="btn btn--ghost">
+        hola@vitastudio.site
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════ FOOTER ════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="footer__brand-name">Quinta Los Nogales</div>
+      <div class="footer__brand-sub">Un proyecto de VITA Studio · 2026</div>
+      <p class="footer__brand-desc">
+        Restauración integral de propiedades con alma. Diseñamos como si fuéramos a vivir ahí.
+      </p>
+    </div>
+    <div class="footer__col">
+      <h4>Proyecto</h4>
+      <ul>
+        <li><a href="#manifesto">Historia</a></li>
+        <li><a href="#compare">Antes & Después</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://wa.me/528123532365" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:hola@vitastudio.site">Correo</a></li>
+        <li><a href="https://vitastudio.site" target="_blank" rel="noopener">vitastudio.site</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div>© 2026 VITA Studio · Monterrey, México</div>
+    <div>Diseño & desarrollo · VITA Studio</div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════ STICKY WHATSAPP ════════════════════════════════════════ -->
+<a href="https://wa.me/528123532365" target="_blank" rel="noopener" class="fab" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+  // ════════════════ NAV SCROLL ════════════════
+  const nav = document.getElementById('nav');
+  let lastScroll = 0;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y > 50) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+    lastScroll = y;
+  });
+
+  // ════════════════ BEFORE/AFTER SLIDER ════════════════
+  document.querySelectorAll('[data-slider]').forEach(slider => {
+    const afterWrap = slider.querySelector('.slider__after-wrap');
+    const handle = slider.querySelector('.slider__handle');
+    const afterImg = slider.querySelector('.slider__after-img');
+    let isDragging = false;
+    let touched = false;
+
+    // Keep the after image at the full slider width so it appears "underneath" the before image
+    const syncAfterImgWidth = () => {
+      const rect = slider.getBoundingClientRect();
+      if (afterImg) afterImg.style.width = rect.width + 'px';
+    };
+
+    const setPosition = (percent) => {
+      percent = Math.max(0, Math.min(100, percent));
+      afterWrap.style.width = percent + '%';
+      handle.style.left = percent + '%';
+    };
+
+    // Initial setup — sync sizing first, then set the position
+    syncAfterImgWidth();
+    setPosition(50);
+
+    window.addEventListener('resize', () => {
+      syncAfterImgWidth();
+    });
+
+    // Also re-sync once images load (their natural size becomes known)
+    slider.querySelectorAll('img').forEach(img => {
+      if (img.complete) syncAfterImgWidth();
+      else img.addEventListener('load', syncAfterImgWidth);
+    });
+
+    const updateFromEvent = (e) => {
+      if (!isDragging) return;
+      const rect = slider.getBoundingClientRect();
+      const x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+      const percent = (x / rect.width) * 100;
+      setPosition(percent);
+      if (!touched) {
+        slider.classList.add('is-touched');
+        touched = true;
+      }
+    };
+
+    const start = (e) => {
+      isDragging = true;
+      slider.classList.add('is-dragging');
+      // Update position on first click/tap so user can click anywhere to jump
+      const rect = slider.getBoundingClientRect();
+      const x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+      const percent = (x / rect.width) * 100;
+      setPosition(percent);
+      if (!touched) {
+        slider.classList.add('is-touched');
+        touched = true;
+      }
+      e.preventDefault();
+    };
+
+    const stop = () => {
+      isDragging = false;
+      slider.classList.remove('is-dragging');
+    };
+
+    // Mouse events
+    slider.addEventListener('mousedown', start);
+    window.addEventListener('mousemove', updateFromEvent);
+    window.addEventListener('mouseup', stop);
+
+    // Touch events
+    slider.addEventListener('touchstart', start, { passive: false });
+    window.addEventListener('touchmove', updateFromEvent, { passive: false });
+    window.addEventListener('touchend', stop);
+
+    // Auto demo animation on first reveal (only if user hasn't interacted yet)
+    let demoed = false;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !demoed && !touched) {
+          demoed = true;
+          let pos = 50;
+          let dir = 1;
+          let steps = 0;
+          const maxSteps = 100;
+          const animate = () => {
+            if (touched || steps >= maxSteps) return;
+            pos += dir * 0.5;
+            if (pos > 72) dir = -1;
+            if (pos < 28) dir = 1;
+            setPosition(pos);
+            steps++;
+            requestAnimationFrame(animate);
+          };
+          setTimeout(animate, 700);
+        }
+      });
+    }, { threshold: 0.5 });
+    observer.observe(slider);
+  });
+
+  // ════════════════ REVEAL ON SCROLL ════════════════
+  // Progressive enhancement: only hide if IntersectionObserver is available.
+  // After the observer triggers, content reveals. Fallback ensures everything
+  // shows if observer never fires (e.g., reduced motion, fast scroll).
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -60px 0px' });
+
+    document.querySelectorAll('.compare__chapter, .process__step, .spec__block, .manifesto__inner').forEach(el => {
+      el.classList.add('reveal-init');
+      revealObserver.observe(el);
+    });
+
+    // Safety net: after 5s, force-reveal any element still hidden
+    setTimeout(() => {
+      document.querySelectorAll('.reveal-init:not(.is-in)').forEach(el => el.classList.add('is-in'));
+    }, 5000);
+  }
+
+  // ════════════════ SMOOTH SCROLL FOR ANCHORS ════════════════
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
